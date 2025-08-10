@@ -1,0 +1,12 @@
+# Environment variables
+.env
+.env.local
+.env*.local
+
+# Node modules
+node_modules/
+
+# Other common ignores
+.DS_Store
+.idea/
+*.log
